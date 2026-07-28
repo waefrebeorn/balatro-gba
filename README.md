@@ -161,4 +161,14 @@ See [Joker Art Discussion](https://github.com/cellos51/balatro-gba/discussions/6
 ## **Sounds**
 For the mult and xmult sound effects: [Toy records#06-E3-02.wav by poissonmort](https://freesound.org/s/253249/) used under License: Attribution 4.0
 
-All other sound effects were created by LocalThunk and are used under Creative Commons - CC0 license. 
+All other sound effects were created by LocalThunk and are used under Creative Commons - CC0 license.
+
+---
+
+## License
+
+This project is licensed under the **Waefrebeorn Umbrella License v3.0**.
+See the [LICENSE](LICENSE) file for the full license text.
+
+The Waefrebeorn Umbrella License is a custom source-available license.
+It is not OSI-approved and not FSF-approved.
